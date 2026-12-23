@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "10.10"
+  version: "11.0"
   name: sage
 
 recipe:
@@ -10,7 +10,7 @@ recipe:
 
 source:
   url: https://github.com/sagemath/sage/archive/${{ version }}.tar.gz
-  sha256: 6960e1b4c33b77bbdff4928b37ad6682a6c5b0762a0bee5c9757aa6b790bbdf6
+  sha256: da1a84bc5c3477af96dfa8c27da6f7fbe35434151cc5a9bdf483a0cf68e2dd30
   patches:
     # See https://github.com/sagemath/sage/issues/42002
     - 0001-Allow-SageMath-to-start-when-neither-HOME-nor-DOT_SA.patch
@@ -23,7 +23,7 @@ source:
     - 0006-Initialize-psutil-before-forking-macOS-doctest-worke.patch
 
 build:
-  number: 1
+  number: 0
   skip: win or match(python, "<3.12") or match(python, ">3.14")
 
 outputs:
